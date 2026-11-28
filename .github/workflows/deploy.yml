@@ -20,10 +20,10 @@ jobs:
       contents: read
     steps:
       - name: Checkout current repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Checkout hub repo
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: ${{ env.HUB_REPO }}
           token: ${{ secrets.HUB_PUSH_TOKEN }}
